@@ -1,0 +1,7 @@
+BasedOnStyle: GNU
+IndentWidth: 4
+BreakBeforeBraces: Attach
+AlwaysBreakTemplateDeclarations: Yes
+AlignConsecutiveAssignments: Consecutive
+BreakAfterAttributes: Always
+AllowShortEnumsOnASingleLine: False

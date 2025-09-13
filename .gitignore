@@ -1,0 +1,10 @@
+# Direnv
+.envrc
+.direnv/
+
+# Emacs
+*~
+\#*\#
+
+# Cache
+.cache/
